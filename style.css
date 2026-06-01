@@ -1,0 +1,52 @@
+@font-face { font-family: Title; src: url(title.woff2); }
+@font-face { font-family: Text; src: url(text.woff2); }
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 7vh 6vw;
+  background: #f7dfa5;
+  color: #20242c;
+  font: 3vh/1.4 Text, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  color: #8f2219;
+  font: 13vh/1 Title, serif;
+}
+
+p {
+  margin: 1.4vh 0 2vh;
+}
+
+ol {
+  width: 41vw;
+  margin: 0;
+  padding: 1.6vh 1.6vw;
+  border: .7vh solid #8a5a2c;
+  border-radius: 1vh;
+  background: #20242c;
+  color: #ffd98a;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 6.6vw 1fr auto;
+  padding: .9vh 0;
+}
+
+em {
+  color: #8fd6a4;
+  font-style: normal;
+}
+
+li:first-child {
+  opacity: .5;
+}
+
+li:nth-child(2) em {
+  color: #ff8a70;
+}
