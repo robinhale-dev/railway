@@ -6,7 +6,7 @@ body {
   margin: 0;
   min-height: 100vh;
   padding: 7vh 6vw;
-  background: #f7dfa5;
+  background: #f7dfa5 url(railway.svg) bottom / cover no-repeat;
   color: #20242c;
   font: 3vh/1.4 Text, sans-serif;
 }
